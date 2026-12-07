@@ -107,9 +107,19 @@ footer{border-top:1px solid var(--line);padding-block:36px;color:var(--mut);font
 .pft{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:.85rem;color:var(--mut)}
 .pft a{color:var(--cy);font-weight:600}
 .pno{border:0;background:transparent;color:var(--mut);font:inherit;text-decoration:underline;cursor:pointer;min-height:44px;padding:0 6px}
-@keyframes sheet{from{transform:translateY(100%)}}
-@media(max-width:640px){.pop{place-items:end stretch;padding:0;background:rgba(3,8,16,.45);backdrop-filter:none;-webkit-backdrop-filter:none}.popb{max-width:none;border-radius:20px 20px 0 0;padding:20px 16px calc(10px + env(safe-area-inset-bottom));animation:sheet .3s}.popb::before{content:"";display:block;width:36px;height:4px;border-radius:2px;background:var(--line);margin:-8px auto 12px}}
 @media(max-width:640px){.popb .logo img{height:22px}.popb h2{font-size:1.15rem;margin:10px 0 2px}.popb .psub{margin-bottom:8px;font-size:.88rem}.pbn{display:flex;flex-wrap:wrap;gap:2px 12px;margin-bottom:10px;font-size:.8rem}.pbn li::before{margin-right:4px}.peq{gap:6px}.eqb{min-height:44px;padding:.5rem .6rem;gap:6px;font-size:.82rem}.eqb svg{width:16px;height:16px}.pft{margin-top:4px}}
 .fab{width:60px;height:60px;min-height:0;padding:0;border-radius:50%}
 .fab svg{width:32px;height:32px}
 .wi{width:20px;height:20px;flex:none}
+.popb:focus{outline:none}
+.hero{overflow-x:clip}
+@supports not (overflow:clip){.hero::before{right:0}}
+.mb{display:none;flex:none;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);align-items:center;justify-content:center;cursor:pointer}
+.mb svg{width:22px;height:22px}
+.mb[aria-expanded="true"] .m1,.mb[aria-expanded="false"] .m2{display:none}
+.mp{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:4px 20px 10px}
+.mp a{display:block;padding:15px 4px;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+.mp a:last-child{border-bottom:0}
+@media(max-width:820px){.mb{display:inline-flex}}
+@media(min-width:821px){.mp{display:none!important}}
+@media(max-width:640px){.popb{padding:20px 16px 8px}.eqb{padding:.5rem .5rem;gap:5px;font-size:.8rem}}
