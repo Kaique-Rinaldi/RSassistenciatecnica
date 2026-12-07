@@ -110,3 +110,6 @@ footer{border-top:1px solid var(--line);padding-block:36px;color:var(--mut);font
 @keyframes sheet{from{transform:translateY(100%)}}
 @media(max-width:640px){.pop{place-items:end stretch;padding:0;background:rgba(3,8,16,.45);backdrop-filter:none;-webkit-backdrop-filter:none}.popb{max-width:none;border-radius:20px 20px 0 0;padding:20px 16px calc(10px + env(safe-area-inset-bottom));animation:sheet .3s}.popb::before{content:"";display:block;width:36px;height:4px;border-radius:2px;background:var(--line);margin:-8px auto 12px}}
 @media(max-width:640px){.popb .logo img{height:22px}.popb h2{font-size:1.15rem;margin:10px 0 2px}.popb .psub{margin-bottom:8px;font-size:.88rem}.pbn{display:flex;flex-wrap:wrap;gap:2px 12px;margin-bottom:10px;font-size:.8rem}.pbn li::before{margin-right:4px}.peq{gap:6px}.eqb{min-height:44px;padding:.5rem .6rem;gap:6px;font-size:.82rem}.eqb svg{width:16px;height:16px}.pft{margin-top:4px}}
+.fab{width:60px;height:60px;min-height:0;padding:0;border-radius:50%}
+.fab svg{width:32px;height:32px}
+.wi{width:20px;height:20px;flex:none}
